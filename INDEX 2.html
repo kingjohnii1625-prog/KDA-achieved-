@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KDA Student Achievement Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>KDA Student Achievement Platform</h1>
+    <p>Celebrating Excellence and Inspiring Success</p>
+  </header>
+
+  <nav>
+    <a href="#achievements">Achievements</a>
+    <a href="#profiles">Profiles</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#news">News</a>
+    <a href="#admin">Admin</a>
+  </nav>
+
+  <section id="achievements">
+    <h2>🏆 Student Achievements</h2>
+    <div class="card">
+      <h3>Jane Uwase</h3>
+      <p>Top performer in the National Science Olympiad 2025.</p>
+    </div>
+    <div class="card">
+      <h3>Eric Ndayisenga</h3>
+      <p>Gold medalist in the 100m sprint at the National Sports Meet.</p>
+    </div>
+    <div class="card">
+      <h3>Alice Mukamana</h3>
+      <p>Winner of the National Art Competition 2025.</p>
+    </div>
+  </section>
+
+  <section id="profiles">
+    <h2>👩‍🎓 Student Profiles</h2>
+    <div class="card">
+      <h3>Jane Uwase</h3>
+      <p>Science enthusiast with multiple awards in innovation and STEM projects.</p>
+    </div>
+    <div class="card">
+      <h3>Eric Ndayisenga</h3>
+      <p>Dedicated athlete representing KDA at national sports events.</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>📸 Photo & Video Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/300x200" alt="Award Ceremony">
+      <img src="https://via.placeholder.com/300x200" alt="Sports Event">
+      <img src="https://via.placeholder.com/300x200" alt="Art Exhibition">
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>📰 News & Updates</h2>
+    <ul>
+      <li><strong>Upcoming:</strong> KDA Annual Talent Show – December 2025.</li>
+      <li><strong>Recent:</strong> KDA Robotics Team ranked 2nd nationally!</li>
+    </ul>
+  </section>
+
+  <section id="admin">
+    <h2>🔐 Admin Login</h2>
+    <form>
+      <label>Username:</label>
+      <input type="text" placeholder="Enter username">
+      <label>Password:</label>
+      <input type="password" placeholder="Enter password">
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 KDA School | Designed to Celebrate Student Achievements</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+css
+Copy code
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #eef2f5;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #004aad, #0073e6);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+nav {
+  background: #002f6c;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+section {
+  padding: 2rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #004aad;
+  border-left: 5px solid #004aad;
+  padding-left: 10px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.gallery img {
+  width: 30%;
+  border-radius: 10px;
+  margin: 0.5rem;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.card {
+  background: #f8faff;
+  border-left: 4px solid #0073e6;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+}
+
+input, button {
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #004aad;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0073e6;
+}
+
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+}
+⚙️ script.js
+js
+Copy code
+// Simple JS placeholder for future features
+console.log("KDA Student Achievement Platform loaded successfully!");
